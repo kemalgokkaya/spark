@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16133802403",
+    "project_id": "spark-app-cc659",
+    "storage_bucket": "spark-app-cc659.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16133802403:android:c23a976cb01ff72c4a7216",
+        "android_client_info": {
+          "package_name": "com.example.spark"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1zp3M83iMl1ufUgReUWHq_pio_DOJoBI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
